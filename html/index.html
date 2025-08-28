@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿ERES FELIZ?</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        ¿ERES FELIZ?
+    </header>
+
+    <main>
+        <section>
+            <h1>BIENVENIDOS A FELICIDAD</h1>
+            <p>
+                ¿Sabías que ser feliz a veces solo depende de una taza de café, 
+                un mensaje de la persona que te gusta, o saber que te van a aumentar el <strong>sueldo</strong>?
+            </p>
+        </section>
+
+        <section>
+            <h2>A continuación te muestro la lista de mis alimentos favoritos:</h2>
+            <ul>
+                <li>Carne</li>
+                <li>Pollo</li>
+                <li>Sopa</li>
+            </ul>
+            <p>Mira esta imagen de la carne que me gusta:</p>
+            <img src="/img/R.jpg" alt="Imagen de carne deliciosa">
+        </section>
+
+        <section class="div-principal">
+            <form action="/submit" method="post">
+                <h1>Formulario: ¿Eres Feliz?</h1>
+
+                <p>¿Cuando te levantas le agradeces a Dios?</p>
+                <label>
+                    <input type="radio" name="agradecimiento_dios" value="si"> Sí
+                </label>
+                <label>
+                    <input type="radio" name="agradecimiento_dios" value="no"> No
+                </label>
+
+                <p>¿Perteneces a alguna religión?</p>
+                <label for="religion">Tu religión:</label>
+                <select id="religion" name="religion">
+                    <option value="ateo">Ateo</option>
+                    <option value="cristiano">Cristiano</option>
+                    <option value="catolico">Católico</option>
+                    <option value="creyente">Creyente</option>
+                </select>
+
+                <p>¿Eres feliz con tu nombre?</p>
+                <label>
+                    <input type="radio" name="gusta_nombre" value="si"> Sí
+                </label>
+                <label>
+                    <input type="radio" name="gusta_nombre" value="no"> No
+                </label>
+
+                <br><br>
+                <input type="submit" name="submit" id="submit" value="Enviar">
+            </form>
+        </section>
+        <section>
+        <h2>Ejemplos de Personas Felices</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>¿Es Feliz?</th>
+                    <th>Profesión</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ana</td>
+                    <td>Sí</td>
+                    <td>Diseñadora</td>
+                </tr>
+                <tr>
+                    <td>Carlos</td>
+                    <td>No</td>
+                    <td>Contador</td>
+                </tr>
+                <tr>
+                    <td>Lucía</td>
+                    <td>Sí</td>
+                    <td>Maestra</td>
+                </tr>
+            </tbody>
+        </table>
+        </section>
+        <section>
+            <p><strong>¿QUIERES SABER QUIÉN SOY?</strong>dale click a ese hombre misterioso</p>
+
+            <a href="/soy.html">
+            <img src="/img/mistery.png" alt="HTML tutorial" style="width:42px;height:42px;">
+            </a>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>✨ La felicidad no es un destino, es una forma de viajar. ¡Gracias por visitarnos! ✨</p>
+    </footer>
+
+</body>
+</html>
